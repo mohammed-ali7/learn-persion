@@ -17,6 +17,7 @@
 React 19 · TypeScript · Vite 6 · Tailwind CSS 4 · Netlify
 
 ## التشغيل
-Technical Note: This repository contains the final production build files deployed on Netlify.
 ```bash
 cd persian-app && npm install && npm run dev
+read me:
+Technical Note: This repository contains the final production build files deployed on Netlify.
